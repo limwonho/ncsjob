@@ -1,0 +1,28 @@
+{
+  "name": "ncs-recruit-platform",
+  "version": "1.0.0",
+  "description": "NCS 기반 스마트 채용 매칭 플랫폼",
+  "main": "app.js",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "server": "python -m http.server 3000"
+  },
+  "keywords": [
+    "ncs",
+    "recruitment",
+    "matching",
+    "hiring",
+    "job-seeker",
+    "career"
+  ],
+  "author": "NCS Recruit Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/ncs-recruit-platform"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
