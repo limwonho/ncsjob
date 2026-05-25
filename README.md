@@ -163,7 +163,33 @@ python -m SimpleHTTPServer 8000
 - 사용자 인증/인가 구현
 - 데이터 암호화 (HTTPS)
 - 개인정보 보호 준수
+## 🚀 GitHub 및 Netlify 배포 안내
 
+### 1. GitHub 리포지터리 연결
+
+1. GitHub에서 새 리포지터리를 생성합니다.
+   - 이름: `ncs-recruit-platform`
+   - 공개 또는 비공개 선택
+2. 로컬 리포지터리에 원격 저장소를 추가합니다:
+   ```bash
+git remote add origin https://github.com/임원호/ncs-recruit-platform.git
+git push -u origin master
+```
+
+### 2. Netlify 배포
+
+1. Netlify에 로그인합니다.
+2. "New site from Git" 선택 후 GitHub 리포지터리를 연결합니다.
+3. 브랜치를 `master`로 설정하고 배포합니다.
+4. 빌드 명령은 필요하지 않습니다. 게시 디렉터리는 `.`로 설정합니다.
+
+### 3. `ncsjob.net` 커스텀 도메인 설정
+
+1. Netlify 사이트 설정 > Domain management > Custom domains로 이동
+2. `ncsjob.net`을 추가합니다.
+3. DNS 레코드를 Netlify에서 제공하는 값으로 설정합니다.
+   - 일반적으로 `CNAME` 또는 `A` 레코드
+4. SSL이 발급되면 도메인 연결이 완료됩니다.
 ## 📞 지원
 
 이 프로젝트에 대한 문의가 있으시면 이슈를 등록해주세요.
